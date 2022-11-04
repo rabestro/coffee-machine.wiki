@@ -1,8 +1,8 @@
-# Coffee Machine resources replenishment
+# Coffee machine resources replenishment
 
 ```mermaid
 sequenceDiagram
-    actor Technician
+    participant Technician
     participant Control Unit
     link Control Unit: source code @ https://github.com/rabestro/coffee-machine/blob/main/src/main/kotlin/lv/id/jc/machine/unit/impl/ControlBlock.kt
     participant Storage Unit
