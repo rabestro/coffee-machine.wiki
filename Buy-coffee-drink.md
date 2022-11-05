@@ -51,3 +51,24 @@ What do you want to buy? 1 - espresso, 2 - latte, 3 - cappuccino, back - to main
 Sorry, not enough water!
 ```
 
+## Sequence diagram
+
+```mermaid
+sequenceDiagram
+    actor User as Customer
+    participant CM as CoffeeMachine
+    participant CU as ControlUnit
+    participant SU as StorageUnit
+
+    User ->> CM     : buy
+    CM  ->>+ CU     : process buy
+    CU -->>- User   : What do you want to buy?
+    User ->> CM     : 3 - cappuccino
+    CM  ->>+ CU     : process 3
+    CU  ->>+ SU     : missingFor Cappuccino
+    SU  ->>- CU     : nothing
+    CU  ->>+ SU     : take Cappucino
+    CU -->>- User   : making coffee!
+
+    
+```
