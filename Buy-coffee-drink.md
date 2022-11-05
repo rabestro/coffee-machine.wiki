@@ -68,7 +68,5 @@ sequenceDiagram
     CU  ->>+ SU     : missingFor Cappuccino
     SU  ->>- CU     : nothing
     CU  ->>+ SU     : take Cappucino
-    CU -->>- User   : making coffee!
-
-    
+    CU -->>- User   : making coffee!    
 ```
