@@ -3,7 +3,9 @@
 ```mermaid
 sequenceDiagram
     actor Technician
-    participant Machine as CoffeeMachine
+    participant CoffeeMachine
+    participant ControlUnit
+    participant StorageUnit
 
     Technician      ->>+ CoffeeMachine : powerOn
     CoffeeMachine   ->>+ ControlUnit   : switchTo MainMenu
