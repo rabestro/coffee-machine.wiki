@@ -7,9 +7,13 @@ If the user writes "buy" then they must choose one of three types of coffee that
 
 Do not forget that you can be out of resources for making coffee. If the coffee machine doesn't have enough resources to make coffee, the program should output a message that says it can't make a cup of coffee and state what is missing.
 
-If the user types "buy" to buy a cup of coffee and then changes his mind, they should be able to type "back" to return to the main cycle.
+If the user types `"buy"` to buy a cup of coffee and then changes his mind, they should be able to type `"back"` to return to the main cycle.
 
 ## Example
+
+The coffee machine should have the same initial resources as in the example (400 ml of water, 540 ml of milk, 120 g of coffee beans, 9 disposable cups, and $550 in cash).
+
+The greater-than symbol followed by a space (> ) represents the user input. Note that it's not part of the input.
 
 ```
 Write action (buy, fill, take, remaining, exit): 
