@@ -24,9 +24,15 @@ sequenceDiagram
     User ->> CM     : 3 - cappuccino
     CM  ->>+ CU     : process 3
     CU  ->>+ SU     : allocateResources Cappuccino
-    SU  ->>- CU     : nothing
-    CU  ->>+ SU     : take Cappucino
-    CU -->>- User   : making coffee!    
+    opt not enough resources
+        SU -->> CU : NotEnoughResourcesException
+    end
+    alt enough resources
+        CU -->> User: making you coffee!
+    else some resources are missing
+        CU -->> User: Sorry, not enough resources
+    end
+    deactivate CU
 ```
 
 ## Example
