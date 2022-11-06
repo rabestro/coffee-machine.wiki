@@ -9,6 +9,26 @@ Do not forget that you can be out of resources for making coffee. If the coffee 
 
 If the user types `"buy"` to buy a cup of coffee and then changes his mind, they should be able to type `"back"` to return to the main cycle.
 
+## Sequence diagram
+
+```mermaid
+sequenceDiagram
+    actor User as Customer
+    participant CM as CoffeeMachine
+    participant CU as ControlUnit
+    participant SU as StorageUnit
+
+    User ->> CM     : buy
+    CM  ->>+ CU     : process buy
+    CU -->>- User   : What do you want to buy?
+    User ->> CM     : 3 - cappuccino
+    CM  ->>+ CU     : process 3
+    CU  ->>+ SU     : missingFor Cappuccino
+    SU  ->>- CU     : nothing
+    CU  ->>+ SU     : take Cappucino
+    CU -->>- User   : making coffee!    
+```
+
 ## Example
 
 The coffee machine should have the same initial resources as in the example (400 ml of water, 540 ml of milk, 120 g of coffee beans, 9 disposable cups, and $550 in cash).
@@ -51,22 +71,3 @@ What do you want to buy? 1 - espresso, 2 - latte, 3 - cappuccino, back - to main
 Sorry, not enough water!
 ```
 
-## Sequence diagram
-
-```mermaid
-sequenceDiagram
-    actor User as Customer
-    participant CM as CoffeeMachine
-    participant CU as ControlUnit
-    participant SU as StorageUnit
-
-    User ->> CM     : buy
-    CM  ->>+ CU     : process buy
-    CU -->>- User   : What do you want to buy?
-    User ->> CM     : 3 - cappuccino
-    CM  ->>+ CU     : process 3
-    CU  ->>+ SU     : missingFor Cappuccino
-    SU  ->>- CU     : nothing
-    CU  ->>+ SU     : take Cappucino
-    CU -->>- User   : making coffee!    
-```
