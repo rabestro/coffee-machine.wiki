@@ -1,0 +1,16 @@
+
+## Sequence diagram
+
+```mermaid
+sequenceDiagram
+    actor Technician
+    participant CoffeeMachine
+    participant ControlUnit
+    participant StorageUnit
+
+    ControlUnit    -->>   Technician        : "Write action:"
+    Technician      ->>   CoffeeMachine     : exit
+    CoffeeMachine  ->>+   ControlUnit       : process exit
+    ControlUnit    ->>-   ControlUnit       : switchTo ControlState.Shutdown
+
+```
