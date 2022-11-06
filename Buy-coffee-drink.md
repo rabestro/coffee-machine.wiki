@@ -23,7 +23,7 @@ sequenceDiagram
     CU -->>- User   : What do you want to buy?
     User ->> CM     : 3 - cappuccino
     CM  ->>+ CU     : process 3
-    CU  ->>+ SU     : missingFor Cappuccino
+    CU  ->>+ SU     : allocateResources Cappuccino
     SU  ->>- CU     : nothing
     CU  ->>+ SU     : take Cappucino
     CU -->>- User   : making coffee!    
