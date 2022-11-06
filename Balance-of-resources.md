@@ -1,6 +1,6 @@
 ## Sequence diagram
 
-```
+```mermaid
 sequenceDiagram
     actor Technician
     participant CoffeeMachine
