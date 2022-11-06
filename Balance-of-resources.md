@@ -1,0 +1,21 @@
+## Sequence diagram
+
+```
+sequenceDiagram
+    actor Technician
+    participant CoffeeMachine
+    participant ControlUnit
+    participant StorageUnit
+
+    ControlUnit    -->>   Technician        : Write action
+    Technician      ->>   CoffeeMachine     : remaining
+    CoffeeMachine  ->>+   ControlUnit       : process(remaining)
+
+    loop Resources
+        ControlUnit ->>+ StorageUnit:  volume(resource)
+        StorageUnit -->>- ControlUnit:  Int
+    end
+    ControlUnit    -->>-   Technician        : The coffee machine has
+
+    
+```
