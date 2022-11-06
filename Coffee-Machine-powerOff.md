@@ -1,3 +1,6 @@
+## Objective
+
+Write a program that will work endlessly to make coffee for all interested persons until the shutdown signal is given.
 
 ## Sequence diagram
 
