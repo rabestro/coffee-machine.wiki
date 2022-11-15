@@ -11,7 +11,7 @@ sequenceDiagram
     participant ControlUnit
     participant StorageUnit
 
-    ControlUnit    -->>   Technician        : Write action:
+    %% ControlUnit    -->>   Technician        : Write action:
     Technician      ->>   CoffeeMachine     : exit
     CoffeeMachine  ->>+   ControlUnit       : process exit
     ControlUnit    ->>-   ControlUnit       : switchTo Shutdown
