@@ -9,7 +9,7 @@ sequenceDiagram
     actor Technician
     participant CoffeeMachine
     participant ControlUnit
-    participant StorageUnit
+    %% participant StorageUnit
 
     %% ControlUnit    -->>   Technician        : Write action:
     Technician      ->>   CoffeeMachine     : exit
