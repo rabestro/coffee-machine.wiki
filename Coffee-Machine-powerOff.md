@@ -14,6 +14,6 @@ sequenceDiagram
     ControlUnit    -->>   Technician        : Write action:
     Technician      ->>   CoffeeMachine     : exit
     CoffeeMachine  ->>+   ControlUnit       : process exit
-    ControlUnit    ->>-   ControlUnit       : switchTo ControlState.Shutdown
+    ControlUnit    ->>-   ControlUnit       : switchTo Shutdown
 
 ```
