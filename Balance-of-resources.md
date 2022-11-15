@@ -7,7 +7,7 @@ sequenceDiagram
     participant ControlUnit
     participant StorageUnit
 
-    ControlUnit    -->>   Technician        : Write action
+   % ControlUnit    -->>   Technician        : Write action
     Technician      ->>   CoffeeMachine     : remaining
     CoffeeMachine  ->>   ControlUnit       : process(remaining)
     activate ControlUnit
