@@ -28,7 +28,7 @@ sequenceDiagram
     participant StorageUnit
     link StorageUnit: source code @ https://github.com/rabestro/coffee-machine/blob/main/src/main/kotlin/lv/id/jc/machine/unit/StorageUnit.kt
     
-    ControlUnit-->>CoffeeMachine: Write action
+    % ControlUnit-->>CoffeeMachine: Write action
     CoffeeMachine->>+ControlUnit: process "fill"
     ControlUnit-->>-CoffeeMachine: How many ml of water?
     CoffeeMachine->>+ControlUnit: process 5000
