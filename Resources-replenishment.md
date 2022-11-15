@@ -33,16 +33,24 @@ sequenceDiagram
     Technician ->> CoffeeMachine: fill
     CoffeeMachine->>+ControlUnit: process "fill"
     ControlUnit-->>-Technician: How many ml of water?
+    Technician ->> CoffeeMachine: 5000
     CoffeeMachine->>+ControlUnit: process 5000
     ControlUnit->>+StorageUnit: fill Water, 5000
     ControlUnit-->>-Technician: How many ml of milk?
+    Technician ->> CoffeeMachine: 3000
     CoffeeMachine->>+ControlUnit: process 3000
     ControlUnit->>+StorageUnit: fill Milk, 3000
     ControlUnit-->>-Technician: How many grams of coffee beans?
+
+Technician ->> CoffeeMachine: 1275
+
     CoffeeMachine->>+ControlUnit: process 1275
     ControlUnit->>+StorageUnit: fill CoffeeBeans, 1275
     ControlUnit-->>-Technician: How many disposable cups?
-    CoffeeMachine->>+ControlUnit: process 28
-    ControlUnit->>+StorageUnit: fill DisposableCaps, 28
+
+Technician ->> CoffeeMachine: 30
+
+    CoffeeMachine->>+ControlUnit: process 30
+    ControlUnit->>+StorageUnit: fill DisposableCaps, 30
     ControlUnit-->> Technician: Write action
 ```
