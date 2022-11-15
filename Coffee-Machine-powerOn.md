@@ -7,7 +7,7 @@ sequenceDiagram
     actor Technician
     participant CoffeeMachine
     participant ControlUnit
-    participant StorageUnit
+    % participant StorageUnit
 
     Technician       ->> CoffeeMachine : powerOn
     CoffeeMachine   ->>+ ControlUnit   : switchTo MainMenu
