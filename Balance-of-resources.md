@@ -15,7 +15,7 @@ sequenceDiagram
         ControlUnit ->>+ StorageUnit:  volume resource
         StorageUnit -->>- ControlUnit:  Int
     end
-    ControlUnit    -->>   Technician        : “The coffee machine has”
+    ControlUnit    -->>   Technician        : “The coffee machine has…”
     deactivate ControlUnit
     
 ```
