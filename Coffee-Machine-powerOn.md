@@ -12,7 +12,7 @@ sequenceDiagram
     Technician       ->> CoffeeMachine : powerOn
     CoffeeMachine   ->>+ ControlUnit: powerOn
 
-    ControlUnit   ->>- ControlUnit   : switchTo MainMenu
+    ControlUnit   ->> ControlUnit   : switchTo MainMenu
     ControlUnit    -->>- Technician    : "Write action:"   
 ```
 
