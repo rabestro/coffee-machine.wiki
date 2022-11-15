@@ -21,6 +21,7 @@ Write how many disposable cups you want to add:
 
 ```mermaid
 sequenceDiagram
+    actor Technician 
     participant CoffeeMachine
     participant ControlUnit
     link ControlUnit: source code @ https://github.com/rabestro/coffee-machine/blob/main/src/main/kotlin/lv/id/jc/machine/unit/impl/ControlBlock.kt
@@ -29,6 +30,7 @@ sequenceDiagram
     link StorageUnit: source code @ https://github.com/rabestro/coffee-machine/blob/main/src/main/kotlin/lv/id/jc/machine/unit/StorageUnit.kt
     
     % ControlUnit-->>CoffeeMachine: Write action
+    Technician ->> CoffeeMachine: fill
     CoffeeMachine->>+ControlUnit: process "fill"
     ControlUnit-->>-CoffeeMachine: How many ml of water?
     CoffeeMachine->>+ControlUnit: process 5000
