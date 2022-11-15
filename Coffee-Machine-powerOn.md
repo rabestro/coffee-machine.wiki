@@ -10,7 +10,9 @@ sequenceDiagram
     % participant StorageUnit
 
     Technician       ->> CoffeeMachine : powerOn
-    CoffeeMachine   ->>+ ControlUnit   : switchTo MainMenu
+    CoffeeMachine   ->>+ ControlUnit: powerOn
+
+    ControlUnit   ->>- ControlUnit   : switchTo MainMenu
     ControlUnit    -->>- Technician    : "Write action:"   
 ```
 
