@@ -1,0 +1,6 @@
+# Coffee drinks recipe and price
+
+| Coffee drink | Water | Milk | Coffee Beans |
+| ------------ |------ |----- |------------- |
+| Espresso | 250 | 0 | 16 |
+| Latte | 300 | 100 | 20 |
