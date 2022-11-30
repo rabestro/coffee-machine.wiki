@@ -3,20 +3,6 @@
 ## Objectives
 If a special worker thinks that it is time to fill out all the supplies for the coffee machine, the input line will be "fill". When the user writes "fill", the program should ask them how much water, milk, and coffee and how many disposable cups they want to add to the coffee machine.
 
-### Example
-```
-Write action (buy, fill, take): 
-> fill
-Write how many ml of water you want to add: 
-> 2000
-Write how many ml of milk you want to add: 
-> 500
-Write how many grams of coffee beans you want to add: 
-> 100
-Write how many disposable cups you want to add: 
-> 10
-```
-
 ## Sequence Diagram
 
 ```mermaid
@@ -53,4 +39,18 @@ Technician ->> CoffeeMachine: 30
     CoffeeMachine->>+ControlUnit: process 30
     ControlUnit->>+StorageUnit: fill DisposableCaps, 30
     ControlUnit-->> Technician: Write action
+```
+
+### Example
+```
+Write action (buy, fill, take): 
+> fill
+Write how many ml of water you want to add: 
+> 2000
+Write how many ml of milk you want to add: 
+> 500
+Write how many grams of coffee beans you want to add: 
+> 100
+Write how many disposable cups you want to add: 
+> 10
 ```
